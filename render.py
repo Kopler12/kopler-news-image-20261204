@@ -7,7 +7,7 @@ Run: python3 render.py  ->  writes entry.png next to this file.
 import os
 from PIL import Image, ImageDraw, ImageFont
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 W, H = 1024, 1024
 
 PAPER = (247, 243, 232)
@@ -182,7 +182,7 @@ def markets_scene(draw, x0, y0, x1, y1):
     draw.text((x0 + 14, y1 - 34), "Brent $92.94", font=font(SANS_B, 20), fill=INK)
 
 
-def main():
+def build():
     img = Image.new("RGB", (W, H), PAPER)
     d = ImageDraw.Draw(img)
 
@@ -263,9 +263,9 @@ def main():
            "Gaia maps the Milky Way  ·  DoorDash AI data breach",
            font=font(SANS_B, 14), fill=(247, 243, 232), anchor="ma")
 
-    out = os.path.join(HERE, "entry.png")
+    out = os.path.join(ROOT_DIR, "entry.png")
     img.save(out, "PNG", optimize=True)
 
 
 if __name__ == "__main__":
-    main()
+    build()

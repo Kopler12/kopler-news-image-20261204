@@ -1,4 +1,4 @@
-# The World Today — Friday 4 December 2026
+# The World Today · Friday 4 December 2026
 
 A newspaper front page in one image: the day's news of Friday 4 December 2026.
 Exiled opposition leader Edmundo González returns to Venezuela leads; below it,
@@ -10,6 +10,6 @@ suffers its sharpest fall in four years. Drawn entirely in Python with Pillow;
 run `render.py` to regenerate `entry.png`, and `main.py` copies it to the
 output directory.
 
-[![make.fun](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
-[![rank](https://make.fun/badge/news-image-20261204/Kopler12/kopler-news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
-[![reward](https://make.fun/badge/news-image-20261204/Kopler12/kopler-news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
+<a href="https://make.fun/bounty/news-image-20261204"><img src="https://make.fun/badge/news-image-20261204.svg" alt="make.fun"></a>
+<a href="https://make.fun/bounty/news-image-20261204"><img src="https://make.fun/badge/news-image-20261204/Kopler12/kopler-news-image-20261204/rank.svg" alt="rank"></a>
+<a href="https://make.fun/bounty/news-image-20261204"><img src="https://make.fun/badge/news-image-20261204/Kopler12/kopler-news-image-20261204/reward.svg" alt="reward"></a>
