@@ -1,18 +1,27 @@
 #!/usr/bin/env python3
-"""Emit the front-page image as /output/entry.png (stdlib only)."""
+"""Put the finished front page where the grader looks for it.
 
+The picture itself is drawn by render.py; this file only moves the
+finished bytes into the output folder, twice identically.
+"""
+
+from pathlib import Path
 import os
-import shutil
 
-ROOT = os.path.dirname(os.path.realpath(__file__))
+IMAGE = "entry.png"
 
 
-def emit():
-    target = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(target, exist_ok=True)
-    shutil.copyfile(os.path.join(ROOT, "entry.png"),
-                    os.path.join(target, "entry.png"))
+def _destination() -> Path:
+    folder = os.getenv("MAKEFUN_OUTPUT_DIR") or "/output"
+    return Path(folder) / IMAGE
+
+
+def _main() -> None:
+    here = Path(__file__).resolve().parent
+    target = _destination()
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes((here / IMAGE).read_bytes())
 
 
 if __name__ == "__main__":
-    emit()
+    _main()
